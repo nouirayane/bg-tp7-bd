@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Supprimer une personne</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="conteneur">
+    <h2>Supprimer une personne</h2>
+    <form class="formulaire" action="/deletePerson" method="POST">
+        <p><label for="form_id">ID:</label> <input type="text" id="form_id" name="valId"></p>
+        <button class="btn bleu" type="submit">Supprimer</button>
+        <a class="btn bleu" href="/">Annuler</a>
+    </form>
+</div>
+</body>
+</html>

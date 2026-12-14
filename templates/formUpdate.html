@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Modifier une personne</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="conteneur">
+    <h2>Modifier une personne</h2>
+    <form class="formulaire" action="/updatePerson" method="POST">
+        <p><label for="form_id">ID:</label> <input type="text" id="form_id" name="valId"></p>
+        <p><label for="form_nom">Nom:</label> <input type="text" id="form_nom" name="valNom"></p>
+        <p><label for="form_prenom">Prénom:</label> <input type="text" id="form_prenom" name="valPrenom"></p>
+        <p><label for="form_points">Points:</label> <input type="text" id="form_points" name="valPoints"></p>
+        <button class="btn bleu" type="submit">Modifier</button>
+        <a class="btn bleu" href="/">Annuler</a>
+    </form>
+</div>
+</body>
+</html>

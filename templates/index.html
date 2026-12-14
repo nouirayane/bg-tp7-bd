@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion des personnes (MySQL)</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="conteneur">
+    <table>
+        <tr><th>N°</th><th>Nom</th><th>Prénom</th><th>Points</th></tr>
+        {% for d in data %}
+        <tr>
+            <td class="num">{{ d[0] }}</td>
+            <td>{{ d[1] }}</td>
+            <td>{{ d[2] }}</td>
+            <td class="pts">{{ d[3] }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <div class="resume">
+        <span>{{ lignes }} ligne(s)</span>
+        <span>Total point(s)= {{ total }}</span>
+    </div>
+    <div class="controles">
+        <a class="btn or" href="/dataJson">Console Tableau</a>
+        <a class="btn rouge" href="/formDelete">Supprimer</a>
+        <a class="btn noir" href="/formUpdate">Modifier</a>
+        <a class="btn vert" href="/formAdd">Ajouter</a>
+    </div>
+</div>
+</body>
+</html>
